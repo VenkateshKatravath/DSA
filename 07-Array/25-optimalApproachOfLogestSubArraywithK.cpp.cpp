@@ -20,6 +20,8 @@ int LongestSubArrayWithSumK(vector<int> &a, int k ,int n){
     return maxlen;
     
 }
+// TC is 0(2n)
+// SC is 0(1)
 int main(){
     int n;
     cin>>n;
