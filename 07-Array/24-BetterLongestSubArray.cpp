@@ -27,7 +27,7 @@ int LongestSubArrayWithSumK(vector<int> &a, int n , long long k){
 
 }
 // if I use map Tc is 0(nlogn) bcz of keys are sorted 
-// if I use unorderedMap Tc is 0(n) average
+// if I use unorderedMap Tc  worest case is 0(n2) 
 // Sc is 0(n) 
 int main(){
     int n;
