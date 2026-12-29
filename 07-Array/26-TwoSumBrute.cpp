@@ -14,7 +14,7 @@ vector<int> FindTarget(vector<int> &a, int n, int target){
 
 
 }
-// TC is 0(n2)
+// TC is 0(n*n)
 //  Auxiliary SC is 0(1)
 int main(){
     int n ;

@@ -25,7 +25,7 @@ int LongestSubArraywithK(vector<int> &a,  int k, int n ){
     return LongestLength;
      }
     }
-// TC -->0(n3) optimize to 0(n2) os best case 
+// TC -->0(n*n*n) optimize to 0(n2) os best case 
 // SC -->0(1)
 int main(){
     int n;
